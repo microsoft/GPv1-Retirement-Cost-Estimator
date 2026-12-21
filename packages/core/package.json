@@ -16,7 +16,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "papaparse": "^5.5.4"
+    "papaparse": "^5.7.2"
   },
   "devDependencies": {
     "@types/papaparse": "^5.3.16"
